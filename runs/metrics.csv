@@ -1,0 +1,9 @@
+,accuracy,weighted_accuracy,f1_weighted,mean_f1_macro
+v1 majority baseline,0.7037,0.5,0.4236,0.2292
+v1 ResNet baseline,0.6852,0.558,0.3726,0.2803
+v2 CV + per-species thresholds,0.5556,0.6416,0.6627,0.5214
+RandomForest (ResNet50 features),0.463,0.5764,0.4804,0.3844
+kNN k=5 (ResNet50 features),0.6852,0.777,0.7297,0.5993
+Decision tree (pixels 64x64),0.7222,0.5951,0.6542,0.4208
+kNN k=5 (pixels 64x64),0.5556,0.5583,0.5411,0.3911
+PCA 50 + kNN k=5,0.5556,0.5646,0.6006,0.4268
